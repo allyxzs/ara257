@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="266" viewBox="0 0 720 266" role="img">
+<rect width="720" height="266" fill="#06180d"/>
+<text x="28" y="40" fill="#d9f99d" font-family="sans-serif" font-size="22" font-weight="bold">ARA 257 · Pontos no campeonato (demo)</text>
+<text x="28" y="84" fill="#e7f6e9" font-family="sans-serif" font-size="15">1º Estrela do Bairro</text>
+<rect x="300" y="66" width="380" height="24" rx="12" fill="#a3e635"/>
+<text x="688" y="84" fill="#d9f99d" font-family="sans-serif" font-size="15">7 pts</text>
+<text x="28" y="128" fill="#e7f6e9" font-family="sans-serif" font-size="15">2º Real da Vila</text>
+<rect x="300" y="110" width="271" height="24" rx="12" fill="#2f7d4f"/>
+<text x="579" y="128" fill="#d9f99d" font-family="sans-serif" font-size="15">5 pts</text>
+<text x="28" y="172" fill="#e7f6e9" font-family="sans-serif" font-size="15">3º Atlético do Parque</text>
+<rect x="300" y="154" width="108" height="24" rx="12" fill="#2f7d4f"/>
+<text x="416" y="172" fill="#d9f99d" font-family="sans-serif" font-size="15">2 pts</text>
+<text x="28" y="216" fill="#e7f6e9" font-family="sans-serif" font-size="15">4º União da Praça</text>
+<rect x="300" y="198" width="54" height="24" rx="12" fill="#2f7d4f"/>
+<text x="362" y="216" fill="#d9f99d" font-family="sans-serif" font-size="15">1 pts</text>
+</svg>
