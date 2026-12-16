@@ -1,0 +1,159 @@
+{
+  "time": "Estrela do Bairro",
+  "campeonato": "Liga Amadora do Bairro — turno fictício",
+  "jogadores": [
+    {
+      "nome": "Rafa (fictício)",
+      "posicao": "GOL",
+      "presencas": 10,
+      "total_treinos": 10,
+      "gols": 0
+    },
+    {
+      "nome": "Léo (fictício)",
+      "posicao": "GOL",
+      "presencas": 7,
+      "total_treinos": 10,
+      "gols": 0
+    },
+    {
+      "nome": "Caio (fictício)",
+      "posicao": "DEF",
+      "presencas": 9,
+      "total_treinos": 10,
+      "gols": 1
+    },
+    {
+      "nome": "Beto (fictício)",
+      "posicao": "DEF",
+      "presencas": 10,
+      "total_treinos": 10,
+      "gols": 0
+    },
+    {
+      "nome": "Igor (fictício)",
+      "posicao": "DEF",
+      "presencas": 8,
+      "total_treinos": 10,
+      "gols": 2
+    },
+    {
+      "nome": "Nando (fictício)",
+      "posicao": "DEF",
+      "presencas": 9,
+      "total_treinos": 10,
+      "gols": 0
+    },
+    {
+      "nome": "Téo (fictício)",
+      "posicao": "DEF",
+      "presencas": 5,
+      "total_treinos": 10,
+      "gols": 0
+    },
+    {
+      "nome": "Milo (fictício)",
+      "posicao": "MEI",
+      "presencas": 10,
+      "total_treinos": 10,
+      "gols": 3
+    },
+    {
+      "nome": "Duda (fictícia)",
+      "posicao": "MEI",
+      "presencas": 9,
+      "total_treinos": 10,
+      "gols": 4
+    },
+    {
+      "nome": "Rui (fictício)",
+      "posicao": "MEI",
+      "presencas": 8,
+      "total_treinos": 10,
+      "gols": 1
+    },
+    {
+      "nome": "Vini (fictício)",
+      "posicao": "MEI",
+      "presencas": 6,
+      "total_treinos": 10,
+      "gols": 2
+    },
+    {
+      "nome": "Zeca (fictício)",
+      "posicao": "ATA",
+      "presencas": 9,
+      "total_treinos": 10,
+      "gols": 7
+    },
+    {
+      "nome": "Lia (fictícia)",
+      "posicao": "ATA",
+      "presencas": 10,
+      "total_treinos": 10,
+      "gols": 6
+    },
+    {
+      "nome": "Otto (fictício)",
+      "posicao": "ATA",
+      "presencas": 7,
+      "total_treinos": 10,
+      "gols": 5
+    }
+  ],
+  "resultados": [
+    {
+      "casa": "Estrela do Bairro",
+      "visitante": "União da Praça",
+      "gols_casa": 2,
+      "gols_visitante": 1
+    },
+    {
+      "casa": "Real da Vila",
+      "visitante": "Estrela do Bairro",
+      "gols_casa": 1,
+      "gols_visitante": 1
+    },
+    {
+      "casa": "Estrela do Bairro",
+      "visitante": "Atlético do Parque",
+      "gols_casa": 3,
+      "gols_visitante": 0
+    },
+    {
+      "casa": "União da Praça",
+      "visitante": "Real da Vila",
+      "gols_casa": 0,
+      "gols_visitante": 2
+    },
+    {
+      "casa": "Atlético do Parque",
+      "visitante": "União da Praça",
+      "gols_casa": 1,
+      "gols_visitante": 1
+    },
+    {
+      "casa": "Real da Vila",
+      "visitante": "Atlético do Parque",
+      "gols_casa": 2,
+      "gols_visitante": 2
+    }
+  ],
+  "treinos": [
+    {
+      "data": "2026-12-17",
+      "local": "Campo da praça (fictício)",
+      "foco": "saída de bola"
+    },
+    {
+      "data": "2026-12-19",
+      "local": "Campo da praça (fictício)",
+      "foco": "bola parada"
+    },
+    {
+      "data": "2026-12-21",
+      "local": "Quadra coberta (fictícia)",
+      "foco": "finalização"
+    }
+  ]
+}
